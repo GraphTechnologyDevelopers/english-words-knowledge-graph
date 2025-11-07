@@ -64,6 +64,20 @@ SET w.first_year = CASE
 END;
 ```
 
+## Documentation
+
+Full documentation is available at the [project documentation site](https://graphtechnologydevelopers.github.io/english-words-knowledge-graph/).
+
+To run the documentation site locally:
+
+```bash
+cd docs
+bundle install --path vendor/bundle
+bundle exec jekyll serve --baseurl ""
+```
+
+Visit `http://localhost:4000` to view the site locally.
+
 ## Share-Worthy Ideas
 
 - Drop the GIF in language history threads (#linguistics #dataart).

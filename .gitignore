@@ -10,5 +10,9 @@ __pycache__/
 
 # macOS metadata
 .DS_Store
-data/
-outputs/
+
+# Jekyll build artifacts
+docs/_site/
+docs/.jekyll-cache/
+docs/vendor/
+docs/.bundle/

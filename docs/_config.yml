@@ -1,0 +1,44 @@
+# Site Configuration
+title: English Lexicon Time Machine
+description: Watch the entire English language blossom from Wiktionary + Google Books N-grams, rendered as a living, breathing prefix galaxy.
+lang: en
+
+# GitHub Pages Configuration
+# For project sites: url is https://{username}.github.io, baseurl is /{repository-name}
+# For user/org sites: url is https://{username}.github.io, baseurl is ""
+# GitHub Pages will override these if GitHub Pages is enabled, but set them explicitly for local dev
+url: https://graphtechnologydevelopers.github.io
+baseurl: /english-words-knowledge-graph
+
+permalink: /:path/
+markdown: kramdown
+highlighter: rouge
+
+# Plugins
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Markdown settings
+kramdown:
+  input: GFM
+  hard_wrap: false
+  toc_levels: 2..4
+
+# SEO and Social
+twitter:
+  username: codegraph
+
+# Defaults: make .md files use page layout
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: page
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: page
+
